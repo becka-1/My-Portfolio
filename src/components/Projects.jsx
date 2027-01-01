@@ -25,7 +25,7 @@ const PROJECTS = [
     title: 'My New Portfolio Website',
     description:
       'A modern, interactive developer portfolio built with React and Framer Motion. Features a scroll-driven horizontal project carousel, smooth intro animations, dynamic dark/light theme switching, smooth buttons and links interactions, and responsive design.',
-    href: 'https://bereketmelaku-portfolio.vercel.app/',
+    href: 'https://bereketmelaku.pro.et/',
     github: 'https://github.com/becka-1/My-Portfolio',
   },
   {

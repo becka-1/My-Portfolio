@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bereketmelaku-portfolio.vercel.app/sitemap.xml
+Sitemap: https://bereketmelaku.pro.et/sitemap.xml

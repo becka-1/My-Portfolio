@@ -1,13 +1,13 @@
 # Bereket Melaku — Developer Portfolio
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-bereketmelaku--portfolio.vercel.app-blue?style=for-the-badge&logo=vercel)](https://bereketmelaku-portfolio.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-bereketmelaku.pro.et-blue?style=for-the-badge&logo=vercel)](https://bereketmelaku.pro.et/)
 [![React](https://img.shields.io/badge/React-19.2-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-8.2-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-13.1-black?style=for-the-badge&logo=framer&logoColor=white)](https://www.framer.com/motion/)
 
 A modern, interactive, and high-performance personal portfolio website built with **React**, **Vite**, **Framer Motion**, and **Vanilla CSS**. Designed with rich micro-interactions, dark/light theme support, and a smooth scroll-driven animations.
 
-🔗 **Live Website:** [https://bereketmelaku-portfolio.vercel.app/](https://bereketmelaku-portfolio.vercel.app/)
+🔗 **Live Website:** [https://bereketmelaku.pro.et/](https://bereketmelaku.pro.et/)
 
 ---
 
@@ -128,7 +128,7 @@ The optimized production assets will be generated in the `dist/` directory.
 ## 📬 Contact & Connect
 
 - **Author:** Bereket Melaku
-- **Website:** [bereketmelaku-portfolio.vercel.app](https://bereketmelaku-portfolio.vercel.app/)
+- **Website:** [bereketmelaku.pro.et](https://bereketmelaku.pro.et/)
 - **LinkedIn:** [linkedin.com/in/bereket-melaku](https://www.linkedin.com/in/bereket-melaku/)
 - **Telegram:** [@Bereketme_10](https://t.me/Bereketme_10)
 - **Email:** [bereketmelaku887@gmail.com](mailto:bereketmelaku887@gmail.com)
